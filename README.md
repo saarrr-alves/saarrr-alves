@@ -48,9 +48,9 @@ Sou desenvolvedora formada em **Sistemas para Internet**, com foco na constru√ß√
 
 <p align="left">
   <a href="https://www.linkedin.com/in/saraalvesmaia/">
-    <img src="https://img.shields.io/badge/LinkedIn-292B30?style=flat-square&logo=linkedin&logoColor=F5F1EA" height="32" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-3F473F?style=flat-square&logo=linkedin&logoColor=F5F1EA" width="100" alt="LinkedIn" />
   </a>
   <a href="mailto:saraealvesemaia@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-3F473F?style=flat-square&logo=gmail&logoColor=F5F1EA" height="32" alt="E-mail" />
+    <img src="https://img.shields.io/badge/Gmail-3F473F?style=flat-square&logo=gmail&logoColor=F5F1EA" width="100" alt="E-mail" />
   </a>
 </p>
